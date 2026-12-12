@@ -31,6 +31,12 @@ should start with the [README](../README.md) and [user guide](user-guide.md).
   manual live acceptance, cached/stale state, and scheduler integration.
 - **0.3.16:** optional-name error isolation, standard IoX rename precedence,
   and safe automatic DS2438 application selectors.
+- **0.3.17:** explicit DS2438 generic-voltage and calibrated-solar applications
+  with controlled live functional acceptance.
+- **0.3.18:** complete DS9490 enumeration and exact family-`0x81` adapter
+  identity binding, with ambiguous and wrong-adapter refusal.
+- **0.3.19:** bounded, default-off automatic recovery of the already accepted
+  adapter identity, including controlled restart and reboot acceptance.
 
 ## Engineering records
 

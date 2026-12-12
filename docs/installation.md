@@ -2,9 +2,13 @@
 
 ## Before installing
 
-eisy-onewire 0.3.19 is a public beta for Universal Devices eisy. It preserves
-the identity-bound operation introduced in 0.3.18 and adds an explicit,
-default-off automatic recovery policy. Confirm that:
+eisy-onewire 0.3.19 is commercially available for Universal Devices eisy
+through the eisy-ui Plugin Store. Choose either the Standard free 30-day trial
+or the Standard $20 perpetual license. The perpetual license is a one-time
+purchase with no subscription, and both options install v0.3.19.
+
+Version 0.3.19 preserves the accepted 0.3.18 identity-bound operation and adds
+an explicit, default-off automatic recovery policy. Confirm that:
 
 - eisy-ui/PG3x and IoX are current;
 - a DS9490/DS9490R (USB VID `04fa`, PID `2490`) is attached;
@@ -17,30 +21,35 @@ Do not install FreeBSD packages, create accounts, add global devd rules, or run
 manual `chmod`/`chown` commands. The supported Plugin Store lifecycle creates
 the isolated plugin account and asks UDX to render the packaged hardware rule.
 
-The project is distributed under the MIT License. The archive includes both
-`LICENSE` and `THIRD_PARTY_NOTICES.md`.
+The source code is distributed under the MIT License. Commercial Plugin Store
+licensing is separate from the MIT source-code license. The archive includes
+both `LICENSE` and `THIRD_PARTY_NOTICES.md`.
 
 ## Install from eisy-ui
 
-1. Open the Plugin Store in eisy-ui and locate **eisy-onewire**.
-2. Install it into an unused slot. For an update, use the existing plugin's
+1. Open the [Universal Devices eisy-ui Plugin Store](https://www.universal-devices.com/store/plugins.html)
+   on the target eisy and locate **eisy-onewire**.
+2. Select either the **Standard free 30-day trial** or the **Standard $20
+   perpetual license**. Both install v0.3.19; the perpetual option is a
+   one-time purchase with no subscription.
+3. Install it into an unused slot. For an update, use the existing plugin's
    supported Update/Reinstall action so its slot and NSID are retained.
-3. Wait for the plugin to report **Connected**.
-4. Confirm the 1-Wire Controller appears in IoX. If the profile was just
+4. Wait for the plugin to report **Connected**.
+5. Confirm the 1-Wire Controller appears in IoX. If the profile was just
    installed, reopen the IoX Admin Console or refresh eisy-ui rather than
    reinstalling immediately.
-5. Verify the installed device configuration is restricted to USB VID `04fa`,
+6. Verify the installed device configuration is restricted to USB VID `04fa`,
    PID `2490`, `/dev/$cdev`, the dedicated plugin account, and mode `0600`.
-6. On a first installation, disconnect and reconnect the DS9490 once after the
+7. On a first installation, disconnect and reconnect the DS9490 once after the
    device rule is installed. This lets FreeBSD create a new device node with
    the intended ownership.
-7. Confirm the startup detector reports one accessible adapter. It opens and
+8. Confirm the startup detector reports one accessible adapter. It opens and
    immediately closes the adapter; it does not claim an interface or send a
    1-Wire command. Ordinary access remains disarmed.
-8. With exactly the accepted adapter connected, click **Verify Adapter
+9. With exactly the accepted adapter connected, click **Verify Adapter
    Identity** once. Require a successful Notice containing the expected
    family-`0x81` ROM before enabling the scheduler or refreshing a sensor.
-9. Optionally enable **Automatic Adapter Recovery** only after the accepted
+10. Optionally enable **Automatic Adapter Recovery** only after the accepted
    identity is established. This authorizes one bounded root identity Search
    ROM after startup or a supported reconnect event. The readiness window is
    eight seconds; after it expires, verify manually. Recovery does not

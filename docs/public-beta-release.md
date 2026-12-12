@@ -1,5 +1,11 @@
 # v0.3.19 public beta release kit
 
+> **Historical record.** This document preserves the v0.3.19 Beta release
+> notes, Store metadata, acceptance record, and publication plan. It does not
+> describe current availability or pricing. The current commercially available
+> release remains v0.3.19; see the [README](../README.md) and
+> [installation guide](installation.md).
+
 ## GitHub repository description
 
 Native DS9490 1-Wire plugin for Universal Devices eisy with identity-bound
