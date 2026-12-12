@@ -4,12 +4,17 @@
 the DS9490R USB adapter directly through FreeBSD libusb, so a separate
 Raspberry Pi, OWFS server, or network bridge is not required.
 
-Version **0.3.19** is a public beta. It adds explicitly authorized unattended
-recovery of an already accepted DS9490 identity while retaining the fail-closed
-adapter protections introduced in 0.3.18. Controlled live acceptance covered
-plugin restart and a full eisy reboot, automatic restoration of the accepted
-adapter binding, resumed staggered scheduling, and the existing DS18B20,
-DS2409, and configured DS2438 applications. Review the
+Version **0.3.19** is commercially available through the Universal Devices
+**eisy-ui Plugin Store** in two Standard options: a **free 30-day trial** or a
+**$20 perpetual license**. The perpetual license is a one-time purchase; no
+subscription is required. Both options install eisy-onewire v0.3.19.
+
+Automated regression testing and controlled live hardware acceptance are
+separate validation stages. Controlled live acceptance covered plugin restart
+and a full eisy reboot, automatic restoration of the accepted adapter binding,
+resumed staggered scheduling, and the existing DS18B20, DS2409, and configured
+DS2438 applications. The timing-sensitive retained-handle invalidation and
+reconnect path remains automated-regression-only. Review the
 [known limitations](#known-limitations) before enabling branch access or
 automatic refresh.
 
@@ -46,8 +51,10 @@ permissions.
 
 ## Installation
 
-Install the beta through the supported eisy-ui Plugin Store/Local-store
-lifecycle. Keep the existing slot when upgrading.
+Purchase or start the trial through the
+[Universal Devices eisy-ui Plugin Store](https://www.universal-devices.com/store/plugins.html),
+then use the supported Plugin Store lifecycle. Keep the existing slot when
+upgrading.
 
 1. Back up your eisy and record existing plugin configuration.
 2. Install or update **eisy-onewire** in eisy-ui.
@@ -191,8 +198,8 @@ stale. Cached values also return as stale after plugin restart until refreshed.
   defaults refuse operations that require acknowledgment.
 - Unattended DS2438/branch humidity polling passed controlled live acceptance
   in v0.3.16 under explicit DS2409 authorization.
-- This is beta software; preserve backups and validate manually before enabling
-  automation.
+- Commercial availability does not remove the documented limitations;
+  preserve backups and validate manually before enabling automation.
 
 ## Documentation
 
@@ -218,6 +225,8 @@ For general eisy and Plugin Store questions, use the
 
 ## License
 
-eisy-onewire is released under the [MIT License](LICENSE). Attribution and
-license information for third-party dependencies and test material is recorded
-in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+The eisy-onewire source code remains available under the
+[MIT License](LICENSE). Commercial Plugin Store licensing and purchase terms
+are separate from the MIT source-code license. Attribution and license
+information for third-party dependencies and test material is recorded in
+[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

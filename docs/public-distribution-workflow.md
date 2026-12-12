@@ -1,5 +1,9 @@
 # Public distribution workflow
 
+This workflow distributes the public MIT-licensed source snapshot. It does not
+define or grant the separate commercial eisy-ui Plugin Store license, trial,
+pricing, or purchase terms.
+
 The private `eisy-onewire-dev` repository is the authoritative development
 source. The public `eisy-onewire` repository receives reviewed source snapshots
 with independent history. Private commits are never pushed, merged, or grafted
@@ -29,9 +33,8 @@ into the public repository.
 
 ## Publish a snapshot
 
-After explicit publication approval, initialize independent history inside the
-exported directory. Use the verified GitHub noreply identity associated with
-the maintainer account:
+For the original v0.3.15 public-Beta snapshot, the reviewed initialization used
+the verified GitHub noreply identity associated with the maintainer account:
 
 ```text
 git init -b main
